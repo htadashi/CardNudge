@@ -32,7 +32,8 @@ Allow restricted settings.
 - Images and audio show as [image] and [audio]: AnkiDroid does not share its media files.
 - Daily limits and scheduling are AnkiDroid's. When nothing is due, nothing appears.
 - A browser is one app: cards appear on every site, not only manga sites.
-- Each GitHub build is signed with a new key, so uninstall the old version before updating.
+- GitHub builds are signed with the `SIGNING_KEY_BASE64` Actions secret. Without it, each build
+  gets a new key and you must uninstall the old version before updating.
 
 ## Problems
 - **No cards:** read the Card Nudge notification; it says why. For a quick test, set 1 to 1 minutes.
