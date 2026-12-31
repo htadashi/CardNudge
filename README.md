@@ -5,16 +5,10 @@ saved in AnkiDroid. Needs Android 10 or later and AnkiDroid.
 
 ## Get the APK
 
-**With GitHub (nothing to install)**
-1. Create a new private repository on GitHub.
-2. Choose "uploading an existing file" and drag in everything inside this folder.
-3. Check that `.github/workflows/build.yml` was uploaded. Computers often hide folders that
-   start with a dot. If it is missing, choose Add file > Create new file, name it
-   `.github/workflows/build.yml` and paste in the contents.
-4. Open the Actions tab, wait for "Build APK" to finish, open it and download `CardNudge-apk`.
-5. Unzip it and open `app-debug.apk` on your phone.
+Download the `.apk` from the [latest release](https://github.com/htadashi/CardNudge/releases/latest)
+and open it on your phone.
 
-**With Android Studio:** open this folder, connect your phone and press Run.
+To build it yourself, open this folder in Android Studio, connect your phone and press Run.
 
 ## Set up
 1. Install AnkiDroid **before** Card Nudge and open it once.
@@ -42,3 +36,11 @@ Allow restricted settings.
 
 ## Privacy
 The app has no internet permission. It stores only its settings.
+
+## Publish a new version
+1. In `app/build.gradle`, raise `versionCode` by 1 and set the new `versionName`, such as `1.1`.
+2. Push the change, then create a release on GitHub with the matching new tag, such as `v1.1`.
+3. GitHub builds the APK and attaches it to the release.
+
+## License
+[MIT](LICENSE)
